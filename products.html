@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Page</title>
+    <link rel="stylesheet" href="./home.css">
+    <!-- <link class="linkToRemove" rel="stylesheet" href="./popUp.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style> </style>
+</head>
+<body>
+    <div class="backgroundImage"></div>
+    <div class="lightButton" data-loop="0">
+        <div class="day-night dayButton"><i class="fa-solid fa-cloud-bolt"></i></div>
+        <div class="day-night nightButton"><i class="fa-solid fa-moon"></i></div>
+    </div>
+    <div class="mainContainer">
+
+        <div class="header">
+
+            <div class="navbar">
+                <a href="./index.html" class="navbarItems">Home</a>
+                <a href="./offers.html" class="navbarItems">Offers</a>
+                <a href="javascript:void(0)" class="navbarItems" onclick="showPopUp('offer')">Add Offer</a>
+                <a href="./products.html" class="navbarItems active">Products</a>
+                <a href="javascript:void(0)" class="navbarItems" onclick="showPopUp('product')">Add Products</a>
+            </div>
+
+        </div>
+
+
+        <div class="content">
+
+            <!-- <div class="offerContainer">
+
+                <div class="offerContentContainer">
+
+                    <div class="offerInfoContainer">
+                        <div class="offerName">Name</div>
+                        <div class="offerDate">8$</div>
+                    </div>
+
+                    <div class="verticalRods"></div>
+
+                    <div class="toolsContainer">
+
+                        <div class="offerTool editButton" onclick="giveBody('product','yes')">
+                                <i class="fa-solid fa-pencil"></i>
+                        </div>
+
+                        <div class="offerTool deleteButton" onclick="">
+                                <i class="fa-solid fa-xmark"></i>
+                        </div>
+
+                    </div>
+                    
+                </div>
+
+                <div class="offerContentContainer">
+                    
+                </div>
+                
+            </div> -->
+
+            <!-- <div class="mainTitle"><i class="fa-solid fa-bolt" style="color: var(--dayWhite); text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.6);"></i> Order from us for transportation like <span style="color: var(--dayWhite); text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.6);">lightning</span> delivered</div>
+            
+            <div class="contentInnerContainer">
+
+                <a href="./offers.html" class="contentInnerButton homeLeftButton">
+                    <div class="leftInnerImage innerImages"></div>
+                    <div class="innerText">My Offers</div>
+                </a>
+
+                <div class="contentInnerRod"></div>
+
+                <a href="javascript:void(0)" onclick="showPopUp('offer')" class="contentInnerButton homeRightButton">
+                    <div class="rightInnerImage innerImages"></div>
+                    <div class="innerText">Add Offer</div>
+                </a>
+
+            </div> -->
+            
+        </div>
+
+        
+        
+    </div>
+    
+    <!-- <script src="./addContent.js"></script> -->
+    <script src="./dayLoop.js"></script>
+    <script src="./addPopUps.js"></script>
+</body>
+</html>
